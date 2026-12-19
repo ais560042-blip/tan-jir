@@ -1,0 +1,9 @@
+{
+  "appId": "com.tankwar.game3d",
+  "appName": "Tank War 3D",
+  "webDir": "www",
+  "backgroundColor": "#0b0f0a",
+  "android": {
+    "backgroundColor": "#0b0f0a"
+  }
+}
